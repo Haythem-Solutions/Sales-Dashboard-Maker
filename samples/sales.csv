@@ -1,0 +1,550 @@
+Order ID,Order Date,Category,Product,Channel,Quantity,Order Total
+A1001,01/01/2026,Gifts,Mug,Online,1,12.00
+A1002,02/01/2026,Beans,Single origin 250g,Online,1,9.50
+A1003,02/01/2026,Beans,Decaf 1kg,Online,1,19.00
+A1004,04/01/2026,Beans,Single origin 250g,Online,1,9.50
+A1005,04/01/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1006,08/01/2026,Gifts,Mug,Online,1,"£1,280.00"
+A1007,08/01/2026,Equipment,Hand grinder,Online,1,64.00
+A1008,09/01/2026,Beans,Single origin 250g,Online,1,9.50
+A1009,10/01/2026,Beans,Single origin 250g,Shop,1,9.50
+A1010,10/01/2026,Beans,Decaf 1kg,Online,1,-19.00
+A1011,12/01/2026,Classes,Barista basics,Market stall,1,55.00
+A1012,12/01/2026,Gifts,Mug,Online,1,12.00
+A1013,14/01/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1014,14/01/2026,Beans,Single origin 250g,Shop,1,9.50
+A1015,15/01/2026,Equipment,Pour-over kit,Market stall,1,TBC
+A1016,18/01/2026,Beans,Single origin 250g,Shop,1,9.50
+A1017,19/01/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1018,19/01/2026,Gifts,Mug,Market stall,1,12.00
+A1019,20/01/2026,Beans,House blend 1kg,Online,1,18.50
+A1020,21/01/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1021,31/02/2026,Beans,Decaf 1kg,Market stall,2,38.00
+A1022,25/01/2026,Beans,Decaf 1kg,Market stall,3,57.00
+A1023,25/01/2026,Gifts,Gift box,Online,1,32.00
+A1024,27/01/2026,Beans,Decaf 1kg,Online,2,38.00
+A1025,27/01/2026,Beans,House blend 1kg,Shop,1,18.50
+A1026,28/01/2026,Equipment,Hand grinder,Online,1,64.00
+A1027,28/01/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1028,29/01/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1029,03/02/2026,Beans,Decaf 1kg,Online,1,19.00
+A1030,05/02/2026,Beans,House blend 1kg,Online,3,55.50
+A1031,05/02/2026, beans ,House blend 1kg,Online,1,18.50
+A1032,06/02/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1033,06/02/2026,Beans,Decaf 1kg,Market stall,3,57.00
+A1034,07/02/2026,Beans,House blend 1kg,Shop,1,18.50
+A1035,08/02/2026,Beans,Single origin 250g,Online,1,9.50
+A1036,08/02/2026,Beans,Single origin 250g,Online,1,9.50
+A1037,09/02/2026,Beans,Single origin 250g,Shop,2,19.00
+A1038,09/02/2026,Beans,House blend 1kg,Online,1,18.50
+A1039,10/02/2026,Beans,Single origin 250g,Online,1,9.50
+A1040,10/02/2026,Equipment,Hand grinder,Market stall,2,128.00
+A1041,11/02/2026,,Barista basics,Shop,1,55.00
+A1042,11/02/2026,Classes,Barista basics,Market stall,2,110.00
+A1043,12/02/2026,Beans,Single origin 250g,Market stall,3,28.50
+A1044,13/02/2026,Gifts,Mug,Online,1,12.00
+A1045,13/02/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1046,14/02/2026,Gifts,Gift box,Shop,1,32.00
+A1047,14/02/2026,Classes,Barista basics,Online,2,110.00
+A1048,15/02/2026,Classes,Barista basics,Online,1,55.00
+A1049,16/02/2026,Classes,Latte art,Market stall,1,45.00
+A1050,17/02/2026,Beans,House blend 1kg,Online,2,37.00
+A1051,21/02/2026,Gifts,Gift box,Market stall,1,32.00
+A1052,21/02/2026,Equipment,Pour-over kit,Online,1,38.00
+A1053,24/02/2026,Equipment,Hand grinder,Online,1,64.00
+A1054,24/02/2026,Gifts,Gift box,Online,1,32.00
+A1055,25/02/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1056,28/02/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1057,28/02/2026,Gifts,Gift box,Online,1,32.00
+A1058,01/03/2026,Classes,Barista basics,Online,2,110.00
+A1059,01/03/2026,Beans,Decaf 1kg,Online,1,19.00
+A1060,01/03/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1061,04/03/2026,Beans,House blend 1kg,Market stall,2,37.00
+A1061,04/03/2026,Beans,Single origin 250g,Online,1,9.50
+A1063,07/03/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1064,07/03/2026,Beans,House blend 1kg,Shop,1,18.50
+A1065,08/03/2026,Gifts,Gift box,Market stall,1,32.00
+A1066,09/03/2026,Beans,Single origin 250g,Online,1,9.50
+A1067,09/03/2026,Beans,Decaf 1kg,Online,2,38.00
+A1068,09/03/2026,Gifts,Mug,Online,1,12.00
+A1069,10/03/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1069,10/03/2026,Beans,Single origin 250g,Online,2,19.00
+A1071,10/03/2026,Classes,Latte art,Online,1,45.00
+A1072,11/03/2026,Beans,Single origin 250g,Shop,1,9.50
+A1073,11/03/2026,Equipment,Pour-over kit,Market stall,2,76.00
+A1074,12/03/2026,Beans,Decaf 1kg,Online,1,19.00
+A1075,12/03/2026,Beans,House blend 1kg,Online,3,55.50
+A1076,14/03/2026,Beans,House blend 1kg,Online,1,18.50
+A1077,14/03/2026,Classes,Latte art,Market stall,1,45.00
+A1077,14/03/2026,Beans,House blend 1kg,Online,2,37.00
+A1079,15/03/2026,Beans,House blend 1kg,Online,1,18.50
+A1080,17/03/2026,Beans,House blend 1kg,Online,1,18.50
+A1081,17/03/2026,Beans,Decaf 1kg,Market stall,3,57.00
+A1082,18/03/2026,Equipment,Hand grinder,Online,1,64.00
+A1083,18/03/2026,Gifts,Gift box,Online,1,32.00
+A1084,19/03/2026,Gifts,Mug,Online,1,12.00
+A1085,20/03/2026,Beans,Single origin 250g,Shop,1,9.50
+A1085,20/03/2026,Classes,Latte art,Online,1,45.00
+A1087,21/03/2026,Beans,House blend 1kg,Online,3,55.50
+A1088,22/03/2026,Equipment,Pour-over kit,Shop,3,114.00
+A1089,22/03/2026,Equipment,Hand grinder,Online,1,64.00
+A1090,22/03/2026,Beans,Decaf 1kg,Online,3,57.00
+A1091,25/03/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1092,25/03/2026,Gifts,Mug,Shop,1,12.00
+A1093,27/03/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1093,27/03/2026,Beans,Decaf 1kg,Shop,3,57.00
+A1095,27/03/2026,Beans,Decaf 1kg,Online,1,19.00
+A1096,29/03/2026,Beans,Decaf 1kg,Online,1,19.00
+A1097,29/03/2026,Beans,House blend 1kg,Online,1,18.50
+A1098,30/03/2026,Beans,House blend 1kg,Shop,1,18.50
+A1099,31/03/2026,Equipment,Hand grinder,Online,1,64.00
+A1100,31/03/2026,Equipment,Pour-over kit,Market stall,2,76.00
+A1101,01/04/2026,Beans,Single origin 250g,Online,1,9.50
+A1102,02/04/2026,Classes,Barista basics,Online,2,110.00
+A1103,02/04/2026,Gifts,Gift box,Online,1,32.00
+A1104,02/04/2026,Beans,Decaf 1kg,Market stall,3,57.00
+A1105,03/04/2026,Equipment,Hand grinder,Online,1,64.00
+A1106,03/04/2026,Beans,House blend 1kg,Online,1,18.50
+A1107,03/04/2026,Classes,Barista basics,Online,1,55.00
+A1108,04/04/2026,Beans,House blend 1kg,Online,2,37.00
+A1109,04/04/2026,Classes,Barista basics,Market stall,1,55.00
+A1110,04/04/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1111,06/04/2026,Beans,House blend 1kg,Shop,1,18.50
+A1112,07/04/2026,Beans,House blend 1kg,Online,1,18.50
+A1113,08/04/2026,Equipment,Pour-over kit,Shop,2,76.00
+A1114,09/04/2026,Beans,House blend 1kg,Online,3,55.50
+A1115,09/04/2026,Beans,House blend 1kg,Online,3,55.50
+A1116,09/04/2026,Beans,House blend 1kg,Market stall,2,37.00
+A1117,10/04/2026,Beans,House blend 1kg,Online,1,18.50
+A1118,10/04/2026,Beans,Single origin 250g,Shop,1,9.50
+A1119,11/04/2026,Equipment,Pour-over kit,Shop,2,76.00
+A1120,12/04/2026,Beans,Decaf 1kg,Online,1,19.00
+A1121,14/04/2026,Equipment,Pour-over kit,Online,1,38.00
+A1122,14/04/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1123,14/04/2026,Beans,Decaf 1kg,Online,2,38.00
+A1124,15/04/2026,Classes,Latte art,Online,1,45.00
+A1125,16/04/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1126,16/04/2026,Classes,Barista basics,Online,1,55.00
+A1127,16/04/2026,Gifts,Mug,Online,1,12.00
+A1128,17/04/2026,Gifts,Mug,Online,1,12.00
+A1129,18/04/2026,Classes,Latte art,Market stall,2,90.00
+A1130,18/04/2026,Gifts,Gift box,Online,2,64.00
+A1131,19/04/2026,Beans,House blend 1kg,Shop,1,18.50
+A1132,19/04/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1133,19/04/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1134,20/04/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1135,20/04/2026,Beans,Single origin 250g,Online,1,9.50
+A1136,20/04/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1137,21/04/2026,Gifts,Mug,Online,1,12.00
+A1138,21/04/2026,Beans,House blend 1kg,Online,1,18.50
+A1139,22/04/2026,Beans,Decaf 1kg,Online,2,38.00
+A1140,22/04/2026,Gifts,Mug,Online,1,12.00
+A1141,23/04/2026,Beans,House blend 1kg,Shop,1,18.50
+A1142,23/04/2026,Beans,Single origin 250g,Online,1,9.50
+A1143,23/04/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1144,24/04/2026,Gifts,Gift box,Market stall,1,32.00
+A1145,24/04/2026,Classes,Latte art,Market stall,3,135.00
+A1146,24/04/2026,Beans,Decaf 1kg,Market stall,3,57.00
+A1147,25/04/2026,Beans,House blend 1kg,Online,1,18.50
+A1148,25/04/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1149,25/04/2026,Beans,House blend 1kg,Online,1,18.50
+A1150,26/04/2026,Equipment,Hand grinder,Shop,1,64.00
+A1151,27/04/2026,Equipment,Pour-over kit,Online,1,38.00
+A1152,30/04/2026,Beans,Single origin 250g,Shop,1,9.50
+A1153,30/04/2026,Beans,Single origin 250g,Shop,1,9.50
+A1154,01/05/2026,Beans,Decaf 1kg,Online,1,19.00
+A1155,01/05/2026,Beans,House blend 1kg,Online,1,18.50
+A1156,01/05/2026,Gifts,Mug,Online,1,12.00
+A1157,02/05/2026,Gifts,Mug,Online,1,12.00
+A1158,02/05/2026,Equipment,Pour-over kit,Online,1,38.00
+A1159,02/05/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1160,03/05/2026,Beans,Decaf 1kg,Online,2,38.00
+A1161,04/05/2026,Beans,House blend 1kg,Online,1,18.50
+A1162,05/05/2026,Beans,Decaf 1kg,Shop,2,38.00
+A1163,07/05/2026,Equipment,Hand grinder,Online,1,64.00
+A1164,07/05/2026,Gifts,Gift box,Online,3,96.00
+A1165,07/05/2026,Beans,Single origin 250g,Online,1,9.50
+A1166,09/05/2026,Beans,Single origin 250g,Online,2,19.00
+A1167,11/05/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1168,13/05/2026,Equipment,Pour-over kit,Shop,2,76.00
+A1169,13/05/2026,Beans,House blend 1kg,Shop,1,18.50
+A1170,15/05/2026,Beans,House blend 1kg,Online,1,18.50
+A1171,15/05/2026,Beans,Decaf 1kg,Market stall,2,38.00
+A1172,18/05/2026,Beans,Single origin 250g,Online,2,19.00
+A1173,18/05/2026,Beans,Single origin 250g,Online,2,19.00
+A1174,18/05/2026,Equipment,Hand grinder,Market stall,2,128.00
+A1175,20/05/2026,Beans,House blend 1kg,Online,2,37.00
+A1176,20/05/2026,Beans,Single origin 250g,Shop,1,9.50
+A1177,20/05/2026,Beans,Decaf 1kg,Online,3,57.00
+A1178,21/05/2026,Classes,Latte art,Shop,3,135.00
+A1179,21/05/2026,Beans,Single origin 250g,Online,2,19.00
+A1180,23/05/2026,Beans,Single origin 250g,Market stall,3,28.50
+A1181,24/05/2026,Gifts,Mug,Market stall,1,12.00
+A1182,24/05/2026,Beans,Single origin 250g,Online,1,9.50
+A1183,25/05/2026,Beans,Decaf 1kg,Online,1,19.00
+A1184,26/05/2026,Beans,House blend 1kg,Online,1,18.50
+A1185,28/05/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1186,28/05/2026,Gifts,Gift box,Online,1,32.00
+A1187,28/05/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1188,29/05/2026,Beans,Decaf 1kg,Online,1,19.00
+A1189,31/05/2026,Beans,Single origin 250g,Shop,1,9.50
+A1190,31/05/2026,Classes,Barista basics,Online,1,55.00
+A1191,01/06/2026,Beans,Decaf 1kg,Online,2,38.00
+A1192,02/06/2026,Beans,Decaf 1kg,Online,3,57.00
+A1193,02/06/2026,Equipment,Hand grinder,Online,1,64.00
+A1194,05/06/2026,Gifts,Gift box,Shop,2,64.00
+A1195,05/06/2026,Beans,Decaf 1kg,Online,1,19.00
+A1196,05/06/2026,Beans,Single origin 250g,Online,1,9.50
+A1197,06/06/2026,Beans,House blend 1kg,Shop,1,18.50
+A1198,06/06/2026,Classes,Barista basics,Shop,1,55.00
+A1199,07/06/2026,Beans,Decaf 1kg,Online,1,19.00
+A1200,08/06/2026,Beans,Single origin 250g,Online,1,9.50
+A1201,08/06/2026,Classes,Latte art,Shop,1,45.00
+A1202,09/06/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1203,10/06/2026,Beans,House blend 1kg,Online,2,37.00
+A1204,10/06/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1205,10/06/2026,Equipment,Pour-over kit,Shop,3,114.00
+A1206,11/06/2026,Gifts,Mug,Shop,2,24.00
+A1207,11/06/2026,Beans,House blend 1kg,Shop,2,37.00
+A1208,11/06/2026,Equipment,Pour-over kit,Online,2,76.00
+A1209,13/06/2026,Gifts,Mug,Online,1,12.00
+A1210,13/06/2026,Beans,Decaf 1kg,Online,1,19.00
+A1211,13/06/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1212,15/06/2026,Classes,Barista basics,Shop,1,55.00
+A1213,15/06/2026,Beans,House blend 1kg,Online,3,55.50
+A1214,16/06/2026,Beans,House blend 1kg,Online,1,18.50
+A1215,16/06/2026,Gifts,Mug,Market stall,1,12.00
+A1216,16/06/2026,Beans,Single origin 250g,Online,1,9.50
+A1217,17/06/2026,Equipment,Hand grinder,Online,2,128.00
+A1218,18/06/2026,Beans,Single origin 250g,Shop,1,9.50
+A1219,20/06/2026,Beans,Single origin 250g,Online,2,19.00
+A1220,23/06/2026,Beans,Single origin 250g,Shop,1,9.50
+A1221,23/06/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1222,24/06/2026,Equipment,Pour-over kit,Online,1,38.00
+A1223,24/06/2026,Beans,Single origin 250g,Market stall,3,28.50
+A1224,24/06/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1225,25/06/2026,Classes,Latte art,Online,1,45.00
+A1226,26/06/2026,Beans,House blend 1kg,Online,2,37.00
+A1227,26/06/2026,Beans,House blend 1kg,Shop,1,18.50
+A1228,29/06/2026,Equipment,Hand grinder,Online,1,64.00
+A1229,29/06/2026,Gifts,Gift box,Market stall,1,32.00
+A1230,29/06/2026,Beans,House blend 1kg,Online,1,18.50
+A1231,01/07/2026,Equipment,Pour-over kit,Shop,1,38.00
+A1232,01/07/2026,Gifts,Mug,Market stall,1,12.00
+A1233,02/07/2026,Equipment,Hand grinder,Online,1,64.00
+A1234,03/07/2026,Beans,House blend 1kg,Shop,1,18.50
+A1235,04/07/2026,Gifts,Gift box,Shop,2,64.00
+A1236,04/07/2026,Beans,Single origin 250g,Shop,1,9.50
+A1237,05/07/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1238,05/07/2026,Classes,Latte art,Shop,1,45.00
+A1239,05/07/2026,Equipment,Pour-over kit,Online,1,38.00
+A1240,06/07/2026,Beans,Single origin 250g,Online,2,19.00
+A1241,06/07/2026,Beans,Single origin 250g,Shop,1,9.50
+A1242,06/07/2026,Classes,Barista basics,Shop,1,55.00
+A1243,07/07/2026,Beans,Decaf 1kg,Online,2,38.00
+A1244,07/07/2026,Beans,Single origin 250g,Online,1,9.50
+A1245,07/07/2026,Beans,Single origin 250g,Online,1,9.50
+A1246,08/07/2026,Beans,Decaf 1kg,Online,1,19.00
+A1247,08/07/2026,Beans,Single origin 250g,Online,2,19.00
+A1248,09/07/2026,Beans,House blend 1kg,Market stall,2,37.00
+A1249,12/07/2026,Gifts,Mug,Shop,1,12.00
+A1250,15/07/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1251,15/07/2026,Beans,House blend 1kg,Online,1,18.50
+A1252,16/07/2026,Beans,House blend 1kg,Online,1,18.50
+A1253,16/07/2026,Beans,Single origin 250g,Online,1,9.50
+A1254,16/07/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1255,17/07/2026,Beans,House blend 1kg,Online,1,18.50
+A1256,18/07/2026,Classes,Barista basics,Market stall,1,55.00
+A1257,18/07/2026,Classes,Latte art,Market stall,1,45.00
+A1258,18/07/2026,Beans,House blend 1kg,Online,1,18.50
+A1259,20/07/2026,Gifts,Mug,Shop,2,24.00
+A1260,20/07/2026,Equipment,Pour-over kit,Shop,1,38.00
+A1261,21/07/2026,Equipment,Hand grinder,Online,1,64.00
+A1262,21/07/2026,Beans,House blend 1kg,Online,2,37.00
+A1263,22/07/2026,Classes,Latte art,Market stall,1,45.00
+A1264,23/07/2026,Equipment,Pour-over kit,Market stall,2,76.00
+A1265,23/07/2026,Beans,Single origin 250g,Online,1,9.50
+A1266,24/07/2026,Gifts,Gift box,Shop,1,32.00
+A1267,24/07/2026,Classes,Latte art,Online,1,45.00
+A1268,24/07/2026,Equipment,Hand grinder,Online,1,64.00
+A1269,27/07/2026,Beans,House blend 1kg,Online,2,37.00
+A1270,29/07/2026,Equipment,Hand grinder,Online,1,64.00
+A1271,31/07/2026,Beans,Single origin 250g,Online,2,19.00
+A1272,31/07/2026,Gifts,Mug,Online,1,12.00
+A1273,01/08/2026,Beans,House blend 1kg,Online,3,55.50
+A1274,02/08/2026,Beans,House blend 1kg,Online,1,18.50
+A1275,02/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1276,03/08/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1277,03/08/2026,Gifts,Mug,Online,2,24.00
+A1278,04/08/2026,Beans,Single origin 250g,Shop,2,19.00
+A1279,04/08/2026,Beans,House blend 1kg,Online,1,18.50
+A1280,04/08/2026,Classes,Barista basics,Shop,1,55.00
+A1281,05/08/2026,Beans,Single origin 250g,Online,1,9.50
+A1282,07/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1283,07/08/2026,Gifts,Mug,Shop,3,36.00
+A1284,08/08/2026,Beans,House blend 1kg,Online,3,55.50
+A1285,09/08/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1286,09/08/2026,Classes,Barista basics,Shop,1,55.00
+A1287,09/08/2026,Beans,Decaf 1kg,Online,2,38.00
+A1288,10/08/2026,Gifts,Gift box,Shop,1,32.00
+A1289,10/08/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1290,10/08/2026,Gifts,Gift box,Online,3,96.00
+A1291,12/08/2026,Equipment,Hand grinder,Market stall,2,128.00
+A1292,12/08/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1293,13/08/2026,Equipment,Hand grinder,Online,1,64.00
+A1294,13/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1295,14/08/2026,Gifts,Mug,Shop,1,12.00
+A1296,15/08/2026,Beans,House blend 1kg,Online,1,18.50
+A1297,16/08/2026,Gifts,Gift box,Online,1,32.00
+A1298,17/08/2026,Classes,Latte art,Online,1,45.00
+A1299,20/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1300,20/08/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1301,21/08/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1302,21/08/2026,Beans,House blend 1kg,Market stall,2,37.00
+A1303,21/08/2026,Classes,Latte art,Online,2,90.00
+A1304,22/08/2026,Equipment,Pour-over kit,Shop,1,38.00
+A1305,24/08/2026,Beans,Decaf 1kg,Online,2,38.00
+A1306,24/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1307,24/08/2026,Equipment,Pour-over kit,Online,1,38.00
+A1308,25/08/2026,Classes,Latte art,Online,2,90.00
+A1309,25/08/2026,Beans,Single origin 250g,Online,1,9.50
+A1310,26/08/2026,Beans,Single origin 250g,Online,1,9.50
+A1311,26/08/2026,Classes,Barista basics,Shop,1,55.00
+A1312,27/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1313,27/08/2026,Beans,House blend 1kg,Shop,2,37.00
+A1314,29/08/2026,Beans,Decaf 1kg,Online,1,19.00
+A1315,29/08/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1316,30/08/2026,Beans,Decaf 1kg,Online,2,38.00
+A1317,30/08/2026,Gifts,Mug,Online,1,12.00
+A1318,31/08/2026,Gifts,Gift box,Online,2,64.00
+A1319,01/09/2026,Equipment,Hand grinder,Online,2,128.00
+A1320,01/09/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1321,01/09/2026,Beans,Decaf 1kg,Online,2,38.00
+A1322,02/09/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1323,02/09/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1324,02/09/2026,Beans,Single origin 250g,Shop,2,19.00
+A1325,03/09/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1326,05/09/2026,Beans,Decaf 1kg,Online,2,38.00
+A1327,05/09/2026,Beans,Single origin 250g,Online,2,19.00
+A1328,06/09/2026,Equipment,Hand grinder,Online,1,64.00
+A1329,06/09/2026,Gifts,Mug,Online,1,12.00
+A1330,07/09/2026,Gifts,Gift box,Shop,2,64.00
+A1331,08/09/2026,Beans,Decaf 1kg,Online,2,38.00
+A1332,10/09/2026,Beans,Single origin 250g,Online,1,9.50
+A1333,10/09/2026,Classes,Latte art,Online,1,45.00
+A1334,12/09/2026,Beans,House blend 1kg,Online,1,18.50
+A1335,12/09/2026,Beans,House blend 1kg,Online,2,37.00
+A1336,13/09/2026,Beans,Single origin 250g,Online,2,19.00
+A1337,13/09/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1338,13/09/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1339,15/09/2026,Equipment,Hand grinder,Online,1,64.00
+A1340,16/09/2026,Classes,Barista basics,Market stall,1,55.00
+A1341,16/09/2026,Classes,Barista basics,Market stall,1,55.00
+A1342,17/09/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1343,18/09/2026,Beans,Decaf 1kg,Online,1,19.00
+A1344,19/09/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1345,19/09/2026,Gifts,Mug,Market stall,3,36.00
+A1346,21/09/2026,Beans,Single origin 250g,Online,1,9.50
+A1347,21/09/2026,Classes,Barista basics,Market stall,1,55.00
+A1348,23/09/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1349,23/09/2026,Equipment,Hand grinder,Market stall,2,128.00
+A1350,23/09/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1351,24/09/2026,Beans,House blend 1kg,Market stall,2,37.00
+A1352,27/09/2026,Gifts,Gift box,Shop,2,64.00
+A1353,27/09/2026,Gifts,Gift box,Shop,1,32.00
+A1354,29/09/2026,Equipment,Hand grinder,Online,1,64.00
+A1355,29/09/2026,Gifts,Mug,Market stall,1,12.00
+A1356,29/09/2026,Beans,House blend 1kg,Online,1,18.50
+A1357,30/09/2026,Classes,Barista basics,Market stall,1,55.00
+A1358,30/09/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1359,30/09/2026,Beans,Single origin 250g,Online,1,9.50
+A1360,01/10/2026,Gifts,Gift box,Shop,1,32.00
+A1361,02/10/2026,Beans,Single origin 250g,Online,1,9.50
+A1362,03/10/2026,Classes,Barista basics,Online,2,110.00
+A1363,03/10/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1364,04/10/2026,Gifts,Gift box,Online,2,64.00
+A1365,04/10/2026,Beans,Single origin 250g,Online,1,9.50
+A1366,05/10/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1367,05/10/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1368,05/10/2026,Beans,House blend 1kg,Online,1,18.50
+A1369,06/10/2026,Gifts,Gift box,Market stall,1,32.00
+A1370,06/10/2026,Beans,Decaf 1kg,Shop,3,57.00
+A1371,07/10/2026,Beans,Single origin 250g,Shop,3,28.50
+A1372,07/10/2026,Gifts,Gift box,Shop,2,64.00
+A1373,08/10/2026,Gifts,Gift box,Market stall,1,32.00
+A1374,08/10/2026,Equipment,Hand grinder,Shop,2,128.00
+A1375,08/10/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1376,09/10/2026,Equipment,Hand grinder,Online,1,64.00
+A1377,10/10/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1378,11/10/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1379,11/10/2026,Beans,Single origin 250g,Online,3,28.50
+A1380,12/10/2026,Equipment,Pour-over kit,Online,1,38.00
+A1381,12/10/2026,Gifts,Gift box,Market stall,2,64.00
+A1382,14/10/2026,Classes,Barista basics,Shop,1,55.00
+A1383,14/10/2026,Gifts,Mug,Online,1,12.00
+A1384,15/10/2026,Beans,House blend 1kg,Shop,1,18.50
+A1385,16/10/2026,Equipment,Pour-over kit,Online,1,38.00
+A1386,16/10/2026,Beans,Decaf 1kg,Online,1,19.00
+A1387,17/10/2026,Equipment,Hand grinder,Online,1,64.00
+A1388,17/10/2026,Beans,Single origin 250g,Online,1,9.50
+A1389,19/10/2026,Gifts,Mug,Online,1,12.00
+A1390,20/10/2026,Gifts,Mug,Market stall,1,12.00
+A1391,20/10/2026,Classes,Barista basics,Online,1,55.00
+A1392,21/10/2026,Beans,House blend 1kg,Online,1,18.50
+A1393,21/10/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1394,22/10/2026,Gifts,Gift box,Market stall,2,64.00
+A1395,22/10/2026,Gifts,Gift box,Online,1,32.00
+A1396,22/10/2026,Equipment,Pour-over kit,Online,1,38.00
+A1397,23/10/2026,Gifts,Gift box,Shop,1,32.00
+A1398,23/10/2026,Gifts,Gift box,Online,2,64.00
+A1399,25/10/2026,Classes,Latte art,Online,1,45.00
+A1400,25/10/2026,Beans,House blend 1kg,Shop,3,55.50
+A1401,26/10/2026,Classes,Barista basics,Shop,1,55.00
+A1402,26/10/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1403,26/10/2026,Beans,House blend 1kg,Online,2,37.00
+A1404,27/10/2026,Classes,Barista basics,Online,2,110.00
+A1405,27/10/2026,Gifts,Gift box,Shop,1,32.00
+A1406,27/10/2026,Gifts,Gift box,Online,2,64.00
+A1407,28/10/2026,Gifts,Gift box,Shop,1,32.00
+A1408,28/10/2026,Beans,House blend 1kg,Shop,1,18.50
+A1409,28/10/2026,Beans,House blend 1kg,Online,2,37.00
+A1410,29/10/2026,Equipment,Hand grinder,Online,1,64.00
+A1411,29/10/2026,Beans,Decaf 1kg,Online,1,19.00
+A1412,29/10/2026,Beans,Decaf 1kg,Online,1,19.00
+A1413,30/10/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1414,30/10/2026,Beans,Single origin 250g,Online,1,9.50
+A1415,31/10/2026,Gifts,Gift box,Online,1,32.00
+A1416,31/10/2026,Gifts,Mug,Online,3,36.00
+A1417,31/10/2026,Gifts,Gift box,Market stall,1,32.00
+A1418,01/11/2026,Beans,Single origin 250g,Online,3,28.50
+A1419,02/11/2026,Beans,Single origin 250g,Online,1,9.50
+A1420,02/11/2026,Beans,Single origin 250g,Shop,1,9.50
+A1421,02/11/2026,Beans,Decaf 1kg,Online,1,19.00
+A1422,02/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1423,02/11/2026,Classes,Barista basics,Online,1,55.00
+A1424,03/11/2026,Classes,Latte art,Online,1,45.00
+A1425,03/11/2026,Equipment,Hand grinder,Online,1,64.00
+A1426,03/11/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1427,03/11/2026,Gifts,Gift box,Shop,1,32.00
+A1428,04/11/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1429,04/11/2026,Beans,Decaf 1kg,Market stall,2,38.00
+A1430,05/11/2026,Gifts,Mug,Shop,1,12.00
+A1431,07/11/2026,Classes,Barista basics,Market stall,1,55.00
+A1432,08/11/2026,Beans,Decaf 1kg,Shop,2,38.00
+A1433,08/11/2026,Classes,Latte art,Online,1,45.00
+A1434,08/11/2026,Beans,House blend 1kg,Market stall,3,55.50
+A1435,08/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1436,10/11/2026,Gifts,Gift box,Online,1,32.00
+A1437,12/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1438,12/11/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1439,13/11/2026,Beans,Decaf 1kg,Online,1,19.00
+A1440,13/11/2026,Classes,Barista basics,Market stall,1,55.00
+A1441,13/11/2026,Beans,Single origin 250g,Online,2,19.00
+A1442,13/11/2026,Beans,Decaf 1kg,Online,2,38.00
+A1443,14/11/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1444,15/11/2026,Gifts,Gift box,Market stall,3,96.00
+A1445,16/11/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1446,16/11/2026,Gifts,Gift box,Shop,2,64.00
+A1447,16/11/2026,Beans,Decaf 1kg,Shop,2,38.00
+A1448,16/11/2026,Classes,Barista basics,Online,1,55.00
+A1449,16/11/2026,Gifts,Mug,Market stall,1,12.00
+A1450,17/11/2026,Equipment,Pour-over kit,Online,1,38.00
+A1451,17/11/2026,Beans,Decaf 1kg,Online,1,19.00
+A1452,17/11/2026,Beans,Decaf 1kg,Market stall,3,57.00
+A1453,17/11/2026,Equipment,Hand grinder,Shop,1,64.00
+A1454,17/11/2026,Gifts,Mug,Online,1,12.00
+A1455,18/11/2026,Beans,House blend 1kg,Market stall,1,18.50
+A1456,18/11/2026,Beans,House blend 1kg,Shop,1,18.50
+A1457,18/11/2026,Beans,House blend 1kg,Shop,1,18.50
+A1458,18/11/2026,Beans,Single origin 250g,Online,1,9.50
+A1459,19/11/2026,Beans,House blend 1kg,Market stall,2,37.00
+A1460,19/11/2026,Equipment,Pour-over kit,Online,1,38.00
+A1461,19/11/2026,Classes,Latte art,Online,2,90.00
+A1462,20/11/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1463,20/11/2026,Gifts,Mug,Market stall,1,12.00
+A1464,20/11/2026,Classes,Barista basics,Online,1,55.00
+A1465,20/11/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1466,20/11/2026,Beans,Decaf 1kg,Online,1,19.00
+A1467,21/11/2026,Equipment,Pour-over kit,Online,1,38.00
+A1468,21/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1469,22/11/2026,Gifts,Mug,Market stall,1,12.00
+A1470,22/11/2026,Gifts,Mug,Online,2,24.00
+A1471,22/11/2026,Beans,Single origin 250g,Online,2,19.00
+A1472,22/11/2026,Beans,Single origin 250g,Online,1,9.50
+A1473,23/11/2026,Equipment,Pour-over kit,Online,2,76.00
+A1474,23/11/2026,Classes,Latte art,Online,1,45.00
+A1475,23/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1476,23/11/2026,Beans,Single origin 250g,Shop,1,9.50
+A1477,24/11/2026,Equipment,Pour-over kit,Market stall,2,76.00
+A1478,24/11/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1479,24/11/2026,Beans,Single origin 250g,Shop,1,9.50
+A1480,24/11/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1481,25/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1482,25/11/2026,Beans,Decaf 1kg,Online,1,19.00
+A1483,25/11/2026,Gifts,Mug,Online,1,12.00
+A1484,26/11/2026,Beans,Decaf 1kg,Online,2,38.00
+A1485,26/11/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1486,27/11/2026,Gifts,Mug,Market stall,1,12.00
+A1487,27/11/2026,Beans,Single origin 250g,Market stall,2,19.00
+A1488,28/11/2026,Beans,House blend 1kg,Shop,1,18.50
+A1489,28/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1490,28/11/2026,Beans,Decaf 1kg,Online,1,19.00
+A1491,29/11/2026,Gifts,Mug,Shop,1,12.00
+A1492,30/11/2026,Beans,House blend 1kg,Shop,1,18.50
+A1493,30/11/2026,Beans,House blend 1kg,Online,2,37.00
+A1494,30/11/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1495,30/11/2026,Equipment,Pour-over kit,Online,2,76.00
+A1496,30/11/2026,Beans,House blend 1kg,Online,1,18.50
+A1497,01/12/2026,Equipment,Hand grinder,Online,1,64.00
+A1498,01/12/2026,Equipment,Hand grinder,Shop,2,128.00
+A1499,01/12/2026,Classes,Barista basics,Market stall,2,110.00
+A1500,01/12/2026,Gifts,Gift box,Online,1,32.00
+A1501,01/12/2026,Beans,Single origin 250g,Online,1,9.50
+A1502,02/12/2026,Beans,Single origin 250g,Online,1,9.50
+A1503,02/12/2026,Beans,Single origin 250g,Online,1,9.50
+A1504,02/12/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1505,02/12/2026,Equipment,Hand grinder,Shop,1,64.00
+A1506,03/12/2026,Classes,Latte art,Online,1,45.00
+A1507,04/12/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1508,04/12/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1509,05/12/2026,Classes,Barista basics,Online,1,55.00
+A1510,05/12/2026,Beans,House blend 1kg,Online,1,18.50
+A1511,05/12/2026,Beans,Decaf 1kg,Shop,1,19.00
+A1512,05/12/2026,Gifts,Mug,Online,3,36.00
+A1513,06/12/2026,Equipment,Hand grinder,Market stall,1,64.00
+A1514,07/12/2026,Beans,House blend 1kg,Online,1,18.50
+A1515,07/12/2026,Beans,House blend 1kg,Shop,1,18.50
+A1516,07/12/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1517,07/12/2026,Beans,Single origin 250g,Online,1,9.50
+A1518,07/12/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1519,08/12/2026,Beans,Decaf 1kg,Online,1,19.00
+A1520,09/12/2026,Equipment,Pour-over kit,Online,2,76.00
+A1521,09/12/2026,Classes,Barista basics,Online,1,55.00
+A1522,10/12/2026,Beans,House blend 1kg,Shop,1,18.50
+A1523,10/12/2026,Beans,Decaf 1kg,Online,1,19.00
+A1524,10/12/2026,Beans,Decaf 1kg,Online,1,19.00
+A1525,10/12/2026,Gifts,Gift box,Shop,3,96.00
+A1526,11/12/2026,Gifts,Mug,Market stall,1,12.00
+A1527,11/12/2026,Equipment,Hand grinder,Online,1,64.00
+A1528,11/12/2026,Equipment,Hand grinder,Shop,1,64.00
+A1529,11/12/2026,Classes,Latte art,Online,1,45.00
+A1530,12/12/2026,Beans,Single origin 250g,Online,1,9.50
+A1531,12/12/2026,Classes,Barista basics,Online,1,55.00
+A1532,14/12/2026,Gifts,Mug,Shop,1,12.00
+A1533,14/12/2026,Beans,Decaf 1kg,Market stall,1,19.00
+A1534,14/12/2026,Beans,Decaf 1kg,Market stall,2,38.00
+A1535,14/12/2026,Classes,Barista basics,Online,3,165.00
+A1536,16/12/2026,Equipment,Pour-over kit,Online,2,76.00
+A1537,16/12/2026,Equipment,Pour-over kit,Market stall,1,38.00
+A1538,17/12/2026,Gifts,Gift box,Online,1,32.00
+A1539,17/12/2026,Beans,Single origin 250g,Online,2,19.00
+A1540,18/12/2026,Beans,House blend 1kg,Shop,1,18.50
+A1541,18/12/2026,Beans,Single origin 250g,Shop,1,9.50
+A1542,18/12/2026,Equipment,Hand grinder,Online,1,64.00
+A1543,19/12/2026,Beans,Single origin 250g,Market stall,1,9.50
+A1544,19/12/2026,Equipment,Pour-over kit,Online,3,114.00
+A1545,19/12/2026,Gifts,Mug,Online,2,24.00
+A1546,19/12/2026,Gifts,Gift box,Shop,1,32.00
+A1547,20/12/2026,Classes,Latte art,Online,2,90.00
+A1004,04/01/2026,Beans,Single origin 250g,Online,1,9.50
+A1051,21/02/2026,Gifts,Gift box,Market stall,1,32.00

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root { color-scheme: light; --page:#f5f6f8; --card:#fff; --ink:#191919; --soft:#666;
+  --line:#e4e6ea; --blue:#257de0; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page:#101010;
+  --card:#191919; --ink:#efefef; --soft:#9c9c9c; --line:#333; --blue:#338ced; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--page); color:var(--ink); font:15px/1.45 system-ui,"Segoe UI",Arial,sans-serif; }
+main { max-width:1120px; margin:auto; padding:28px 20px 48px; }
+h1 { font-size:28px; line-height:1.2; margin:0; letter-spacing:-.02em; }
+h2 { font-size:15px; margin:0 0 12px; }
+.soft { color:var(--soft); } #range { margin:4px 0 20px; }
+#filters { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px; }
+label { font-size:13px; color:var(--soft); display:grid; gap:4px; }
+select { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line);
+  border-radius:8px; padding:8px 10px; min-width:150px; max-width:240px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; min-width:0; }
+#cards { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:14px; }
+#cards .value { font-size:27px; font-weight:650; letter-spacing:-.02em; }
+#bars { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:14px 0; }
+#bars > :last-child:nth-child(odd) { grid-column:1/-1; }
+@media (max-width:760px) { #cards { grid-template-columns:repeat(2,1fr); } #bars { grid-template-columns:1fr; }
+  #cards .value { font-size:21px; } .card { padding:14px; } }
+svg { display:block; width:100%; height:240px; overflow:visible; } svg text { fill:var(--soft); font-size:12px; }
+.bar { display:grid; grid-template-columns:minmax(80px,32%) 1fr; gap:10px; align-items:center;
+  padding:5px 0; font-size:13px; border-radius:4px; outline-offset:2px; }
+.bar .name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.bar .track { display:flex; align-items:center; gap:8px; }
+.bar .fill { height:18px; background:var(--blue); border-radius:0 4px 4px 0; flex:none; }
+.bar:hover .fill, .bar:focus .fill { filter:brightness(1.15); }
+#tip { position:fixed; pointer-events:none; background:var(--card); border:1px solid var(--line);
+  box-shadow:0 4px 16px #0003; border-radius:8px; padding:8px 11px; font-size:13px; display:none; z-index:2; max-width:260px; }
+#tip b { display:block; font-size:15px; }
+table { border-collapse:collapse; width:100%; font-size:13px; margin-top:12px; }
+td,th { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+td:nth-child(n+2),th:nth-child(n+2) { text-align:right; font-variant-numeric:tabular-nums; }
+summary { cursor:pointer; font-weight:600; } #notes { font-size:13px; margin-top:16px; }
+@media print { #filters { display:none; } body { background:#fff; } .card { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>{{TITLE}}</h1>
+  <p id="range" class="soft"></p>
+  <div id="filters"></div>
+  <div id="cards"></div>
+  <section class="card"><h2 id="trend-title">Sales by month</h2><div id="trend"></div></section>
+  <div id="bars"></div>
+  <details class="card"><summary>Show the monthly numbers</summary><table id="table"></table></details>
+  <div id="notes" class="soft"></div>
+</main>
+<div id="tip" role="status"></div>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>
+const data = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const TOP = 8, ALL = "\u0000all";
+const chosen = { period: ALL, groups: data.groups.map(() => ALL) };
+
+// Text from the file is only ever added as text, never as HTML.
+function make(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+function money(value, pence = 0) {
+  const size = Math.abs(value).toLocaleString("en-GB",
+    { minimumFractionDigits: pence, maximumFractionDigits: pence });
+  return (value < 0 ? "-" : "") + data.currency + size;
+}
+const sum = rows => rows.reduce((total, row) => total + row[1], 0);
+const countOrders = rows => rows.reduce((total, row) => total + row[row.length - 1], 0);
+const monthName = (key, long) => new Date(key + "-01T12:00:00").toLocaleDateString("en-GB",
+  long ? { month: "long", year: "numeric" } : { month: "short", year: "2-digit" });
+const dayName = key => new Date(key + "T12:00:00").toLocaleDateString("en-GB",
+  { day: "numeric", month: "short", year: "numeric" });
+
+function monthsBetween(first, last) {
+  const list = [];
+  let [year, month] = first.split("-").map(Number);
+  for (let key = first; key <= last;) {
+    list.push(key);
+    month += 1;
+    if (month > 12) { month = 1; year += 1; }
+    key = `${year}-${String(month).padStart(2, "0")}`;
+  }
+  return list;
+}
+
+function showTip(event, title, value) {
+  const tip = $("tip");
+  tip.replaceChildren(make("b", value), make("span", title, "soft"));
+  tip.style.display = "block";
+  const box = event.currentTarget.getBoundingClientRect();
+  const x = event.clientX || box.left + box.width / 2, y = event.clientY || box.top;
+  tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - tip.offsetWidth - 8)) + "px";
+  tip.style.top = Math.max(8, y - tip.offsetHeight - 10) + "px";
+}
+const hideTip = () => { $("tip").style.display = "none"; };
+
+function addFilter(name, options, change) {
+  const label = make("label", name), select = document.createElement("select");
+  for (const [value, text] of options) {
+    const option = make("option", text);
+    option.value = value;
+    select.append(option);
+  }
+  select.addEventListener("change", () => { change(select.value); draw(); });
+  label.append(select);
+  $("filters").append(label);
+}
+
+function drawTrend(months, totals) {
+  const box = $("trend"), width = Math.max(box.clientWidth, 260), height = 240;
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  const add = (tag, attributes, text) => {
+    const node = document.createElementNS(ns, tag);
+    for (const key in attributes) node.setAttribute(key, attributes[key]);
+    if (text !== undefined) node.textContent = text;
+    svg.append(node);
+    return node;
+  };
+  const high = Math.max(...totals, 0), low = Math.min(...totals, 0);
+  const rough = (high - low || 1) / 4, power = 10 ** Math.floor(Math.log10(rough));
+  const step = [1, 2, 2.5, 5, 10].find(n => n * power >= rough) * power;
+  const top = Math.max(Math.ceil(high / step), 1) * step, bottom = Math.floor(low / step) * step;
+  const decimals = step < 1 ? 2 : step % 1 ? 1 : 0;
+  const left = 14 + 7.2 * Math.max(money(top, decimals).length, money(bottom, decimals).length);
+  const right = width - 14, base = height - 28;
+  const x = i => months.length === 1 ? (left + right) / 2 : left + 8 + i * (right - left - 8) / (months.length - 1);
+  const y = value => base - (value - bottom) / (top - bottom) * (base - 12);
+  for (let value = bottom; value <= top + step / 100; value += step) {
+    add("line", { x1: left, x2: right, y1: y(value), y2: y(value), stroke: "var(--line)" });
+    add("text", { x: left - 8, y: y(value) + 4, "text-anchor": "end" }, money(value, decimals));
+  }
+  const every = Math.ceil(months.length / Math.max(2, Math.floor((right - left) / 58)));
+  months.forEach((key, i) => {
+    if (i % every === 0) add("text", { x: x(i), y: height - 6, "text-anchor": "middle" }, monthName(key));
+  });
+  const line = add("line", { y1: 12, y2: base, stroke: "var(--soft)", visibility: "hidden" });
+  add("polyline", { points: months.map((_, i) => `${x(i)},${y(totals[i])}`).join(" "),
+    fill: "none", stroke: "var(--blue)", "stroke-width": 2, "stroke-linejoin": "round" });
+  const dots = months.length <= 36 ? months.map((_, i) => add("circle", { cx: x(i), cy: y(totals[i]),
+    r: 4.5, fill: "var(--blue)", stroke: "var(--card)", "stroke-width": 2 })) : [];
+  const spacing = months.length > 1 ? x(1) - x(0) : right - left;
+  months.forEach((key, i) => {
+    const area = add("rect", { x: x(i) - spacing / 2, y: 0, width: spacing, height: base,
+      fill: "transparent", tabindex: 0, "aria-label": `${monthName(key, true)}: ${money(totals[i])}` });
+    const on = event => {
+      line.setAttribute("x1", x(i)); line.setAttribute("x2", x(i));
+      line.setAttribute("visibility", "visible");
+      showTip(event, monthName(key, true), money(totals[i]));
+    };
+    const off = () => { line.setAttribute("visibility", "hidden"); hideTip(); };
+    area.style.outline = "none";
+    area.addEventListener("pointermove", on); area.addEventListener("focus", on);
+    area.addEventListener("pointerleave", off); area.addEventListener("blur", off);
+  });
+  box.replaceChildren(svg);
+}
+
+function drawBars(rows) {
+  $("bars").replaceChildren();
+  data.groups.forEach((group, index) => {
+    const totals = new Map();
+    for (const row of rows) totals.set(row[index + 2], (totals.get(row[index + 2]) || 0) + row[1]);
+    let ranked = [...totals].sort((a, b) => b[1] - a[1]);
+    if (ranked.length > TOP + 1) {
+      const rest = ranked.slice(TOP);
+      ranked = [...ranked.slice(0, TOP),
+        [`Everything else (${rest.length})`, rest.reduce((total, item) => total + item[1], 0)]];
+    }
+    const card = make("section", undefined, "card");
+    card.append(make("h2", `Sales by ${group.toLowerCase()}`));
+    const biggest = Math.max(...ranked.map(item => item[1]), 0);
+    const all = sum(rows);
+    if (!ranked.length) card.append(make("div", "No sales match these filters.", "soft"));
+    for (const [name, value] of ranked) {
+      const bar = make("div", undefined, "bar"), track = make("div", undefined, "track");
+      const fill = make("div", undefined, "fill");
+      fill.style.width = biggest ? `calc((100% - 78px) * ${Math.max(value, 0) / biggest})` : "0";
+      track.append(fill, make("span", money(value)));
+      bar.append(make("span", name, "name"), track);
+      bar.tabIndex = 0;
+      const share = all > 0 && value >= 0 ? `, ${Math.round(value / all * 100)}% of sales` : "";
+      const on = event => showTip(event, name + share, money(value, 2));
+      bar.addEventListener("pointermove", on); bar.addEventListener("focus", on);
+      bar.addEventListener("pointerleave", hideTip); bar.addEventListener("blur", hideTip);
+      card.append(bar);
+    }
+    $("bars").append(card);
+  });
+}
+
+function draw() {
+  hideTip();
+  const inPeriod = data.rows.filter(row => chosen.period === ALL || row[0].startsWith(chosen.period));
+  const rows = inPeriod.filter(row =>
+    chosen.groups.every((value, i) => value === ALL || row[i + 2] === value));
+  const total = sum(rows), orders = countOrders(rows);
+  const first = inPeriod[0][0].slice(0, 7), last = inPeriod[inPeriod.length - 1][0].slice(0, 7);
+  const months = monthsBetween(first, last);
+  const byMonth = Object.fromEntries(months.map(key => [key, { total: 0, count: 0 }]));
+  for (const row of rows) {
+    const month = byMonth[row[0].slice(0, 7)];
+    month.total += row[1]; month.count += row[row.length - 1];
+  }
+  const totals = months.map(key => byMonth[key].total);
+  const best = months[totals.indexOf(Math.max(...totals))];
+  $("cards").replaceChildren(...[
+    ["Total sales", money(total)], [data.countName, orders.toLocaleString("en-GB")],
+    [data.countName === "Orders" ? "Average order" : "Average sale", orders ? money(total / orders, 2) : "None"],
+    ["Best month", rows.length ? monthName(best) : "None"],
+  ].map(([name, value]) => {
+    const card = make("div", undefined, "card");
+    card.append(make("div", name, "soft"), make("div", value, "value"));
+    return card;
+  }));
+  $("range").textContent = `${dayName(inPeriod[0][0])} to ${dayName(inPeriod[inPeriod.length - 1][0])}`;
+  drawTrend(months, totals);
+  drawBars(rows);
+  const head = make("tr");
+  for (const name of ["Month", data.countName, "Sales"]) head.append(make("th", name));
+  $("table").replaceChildren(head, ...months.map((key, i) => {
+    const row = make("tr");
+    row.append(make("td", monthName(key, true)), make("td", byMonth[key].count), make("td", money(totals[i], 2)));
+    return row;
+  }));
+}
+
+const years = [...new Set(data.rows.map(row => row[0].slice(0, 4)))];
+const monthKeys = [...new Set(data.rows.map(row => row[0].slice(0, 7)))].reverse();
+addFilter("Period", [[ALL, "All dates"], ...(years.length > 1 ? years.map(y => [y, y]) : []),
+  ...monthKeys.map(key => [key, monthName(key, true)])], value => { chosen.period = value; });
+data.groups.forEach((group, index) => {
+  const names = [...new Set(data.rows.map(row => row[index + 2]))].sort();
+  if (names.length <= 200) addFilter(group, [[ALL, "All"], ...names.map(name => [name, name])],
+    value => { chosen.groups[index] = value; });
+});
+for (const note of data.notes) $("notes").append(make("div", `Note: ${note}.`));
+draw();
+let waiting;
+addEventListener("resize", () => { clearTimeout(waiting); waiting = setTimeout(draw, 150); });
+</script>
+</body>
+</html>
